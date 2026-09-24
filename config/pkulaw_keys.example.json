@@ -1,0 +1,19 @@
+﻿{
+  "currentIndex": 0,
+  "lastGlobalClaimDate": "",
+  "keys": [
+    {
+      "id": "key_1",
+      "token": "YOUR_PKULAW_MCP_TOKEN_HERE",
+      "name": "主账号",
+      "status": "active",
+      "lastPoints": 10000,
+      "lastChecked": "",
+      "lastDailyClaimDate": "",
+      "lastClaimResult": "",
+      "webToken": "",
+      "webCookie": "",
+      "note": ""
+    }
+  ]
+}
