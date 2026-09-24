@@ -1,0 +1,10 @@
+﻿# Local sensitive keys & logs
+pkulaw_keys.json
+pkulaw_bridge.log
+*.log
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
